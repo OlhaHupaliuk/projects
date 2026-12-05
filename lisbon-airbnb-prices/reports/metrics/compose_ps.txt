@@ -1,0 +1,6 @@
+﻿NAME                                  IMAGE                               COMMAND                  SERVICE        CREATED          STATUS                    PORTS
+lisbon-airbnb-prices-flask-api-1      lisbon-airbnb-prices-flask-api      "gunicorn --bind 0.0…"   flask-api      28 minutes ago   Up 28 minutes (healthy)   0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp
+lisbon-airbnb-prices-mongo-1          mongo:7.0                           "docker-entrypoint.s…"   mongo          28 minutes ago   Up 28 minutes (healthy)   27017/tcp
+lisbon-airbnb-prices-nginx-1          nginx:1.27-alpine                   "/docker-entrypoint.…"   nginx          28 minutes ago   Up Less than a second     0.0.0.0:80->80/tcp, [::]:80->80/tcp
+lisbon-airbnb-prices-redis-1          redis:7.2-alpine                    "docker-entrypoint.s…"   redis          28 minutes ago   Up 28 minutes (healthy)   6379/tcp
+lisbon-airbnb-prices-streamlit-ui-1   lisbon-airbnb-prices-streamlit-ui   "streamlit run ui/ap…"   streamlit-ui   28 minutes ago   Up 20 minutes             0.0.0.0:8501->8501/tcp, [::]:8501->8501/tcp

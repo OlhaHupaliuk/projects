@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\User\AppData\Local\Python\pythoncore-3.14-64\python.exe
+rootdir: C:\Users\User\lnu\проекти
+plugins: anyio-4.16.0
+collecting ... collected 6 items
+
+cgm-glucose-forecast/tests/test_api.py::test_health PASSED               [ 16%]
+cgm-glucose-forecast/tests/test_api.py::test_metadata_and_stats PASSED   [ 33%]
+cgm-glucose-forecast/tests/test_api.py::test_yuwell_3min_sample PASSED   [ 50%]
+cgm-glucose-forecast/tests/test_api.py::test_analyze_custom_semicolon_yuwell_csv PASSED [ 66%]
+cgm-glucose-forecast/tests/test_api.py::test_predict_point_hypo_alert PASSED [ 83%]
+cgm-glucose-forecast/tests/test_api.py::test_analyze_csv_validation PASSED [100%]
+
+============================= 6 passed in 20.13s ==============================

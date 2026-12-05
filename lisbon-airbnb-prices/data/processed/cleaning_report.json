@@ -1,0 +1,30 @@
+{
+ "raw_rows": 25020,
+ "raw_columns": 90,
+ "hosts": 9484,
+ "max_host_listings": 359,
+ "names_fixed": 9071,
+ "unique_names_fixed": 45,
+ "empty_columns": 13,
+ "raw_price_median": 140.0,
+ "raw_price_max": 13610.67,
+ "missing_price_pct": 11.898481215027976,
+ "quote_currency": {
+  "EUR": 22107,
+  "null": 527
+ },
+ "missing_pct": {
+  "bedrooms": 0.19184652278177458,
+  "beds": 1.5267785771382894,
+  "bathrooms": 0.055955235811350916,
+  "review_scores_rating": 11.278976818545164,
+  "checkin_month": 9.536370903277378
+ },
+ "removed_no_price": 2977,
+ "removed_price_out_of_range": 256,
+ "removed_long_minimum_stay": 249,
+ "removed_long_quote": 634,
+ "removed_no_room_type": 0,
+ "final_rows": 20904,
+ "final_hosts": 8136
+}

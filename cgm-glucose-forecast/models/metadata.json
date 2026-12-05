@@ -1,0 +1,82 @@
+{
+  "champion_model": "Ансамбль LightGBM + XGBoost",
+  "feature_names": [
+    "glucose_now",
+    "lag_15m",
+    "lag_30m",
+    "lag_45m",
+    "lag_60m",
+    "lag_90m",
+    "lag_120m",
+    "delta_15m",
+    "delta_30m",
+    "roc_15m",
+    "accel_30m",
+    "roll_mean_60m",
+    "roll_std_60m",
+    "roll_min_120m",
+    "roll_max_120m",
+    "hour_sin",
+    "hour_cos",
+    "medical_risk_index"
+  ],
+  "feature_importances": {
+    "glucose_now": 839,
+    "lag_15m": 296,
+    "lag_30m": 594,
+    "lag_45m": 416,
+    "lag_60m": 604,
+    "lag_90m": 375,
+    "lag_120m": 635,
+    "delta_15m": 1089,
+    "delta_30m": 780,
+    "roc_15m": 260,
+    "accel_30m": 1296,
+    "roll_mean_60m": 223,
+    "roll_std_60m": 623,
+    "roll_min_120m": 397,
+    "roll_max_120m": 279,
+    "hour_sin": 857,
+    "hour_cos": 750,
+    "medical_risk_index": 187
+  },
+  "intervals": {
+    "30m": {
+      "q05": -0.999,
+      "q95": 1.1
+    },
+    "60m": {
+      "q05": -1.901,
+      "q95": 2.241
+    }
+  },
+  "opt_hypo_thresh": 0.85,
+  "metrics_30m": {
+    "RMSE": 0.646,
+    "MAE": 0.4552,
+    "MAPE_pct": 6.38,
+    "R2": 0.9492,
+    "Clarke_AB_pct": 99.66
+  },
+  "metrics_60m": {
+    "RMSE": 1.2527,
+    "MAE": 0.8851,
+    "MAPE_pct": 12.39,
+    "R2": 0.8087,
+    "Clarke_AB_pct": 98.4
+  },
+  "hypo_metrics": {
+    "ROC_AUC": 0.9707,
+    "PR_AUC": 0.7843,
+    "F1": 0.7195,
+    "Recall": 0.649,
+    "optimal_threshold": 0.85
+  },
+  "hyper_metrics": {
+    "ROC_AUC": 0.9773,
+    "PR_AUC": 0.9503,
+    "F1": 0.8756,
+    "Recall": 0.8221
+  },
+  "training_seconds": 28.93
+}

@@ -1,0 +1,37 @@
+{
+  "total_records": 7043,
+  "total_features": 32,
+  "churn_rate": 0.2653698707936959,
+  "retained_count": 5174,
+  "churned_count": 1869,
+  "avg_tenure_months": 32.37114865824223,
+  "median_tenure_months": 29.0,
+  "avg_monthly_charges": 64.76169246059918,
+  "monthly_charges_q75": 89.85,
+  "avg_total_charges": 2279.7343035638223,
+  "contract_distribution": {
+    "Month-to-month": 0.5501916796819537,
+    "Two year": 0.24066448956410622,
+    "One year": 0.20914383075394008
+  },
+  "internet_distribution": {
+    "Fiber optic": 0.4395854039471816,
+    "DSL": 0.34374556297032516,
+    "No": 0.21666903308249325
+  },
+  "churn_by_contract": {
+    "Month-to-month": 0.4270967741935484,
+    "One year": 0.11269517990495587,
+    "Two year": 0.02831858407079646
+  },
+  "churn_by_tech_support": {
+    "No": 0.4163547365390153,
+    "No internet service": 0.07404980340760157,
+    "Yes": 0.15166340508806261
+  },
+  "churn_by_internet": {
+    "DSL": 0.1895910780669145,
+    "Fiber optic": 0.4189276485788114,
+    "No": 0.07404980340760157
+  }
+}

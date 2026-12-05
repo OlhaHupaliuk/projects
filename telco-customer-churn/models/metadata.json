@@ -1,0 +1,361 @@
+{
+  "model_name": "XGBoost",
+  "algorithm": "XGBClassifier (Gradient Boosted Trees)",
+  "target": "Churn",
+  "optimal_threshold": 0.34,
+  "default_threshold": 0.5,
+  "monthly_charges_q75": 89.85,
+  "optimal_threshold_metrics": {
+    "threshold": 0.34,
+    "f1_score": 0.6384976525821596,
+    "precision": 0.5690376569037657,
+    "recall": 0.7272727272727273,
+    "accuracy": 0.7814052519517388,
+    "extra_saved_customers": 79
+  },
+  "best_params": {
+    "Random Forest": {
+      "n_estimators": 100,
+      "min_samples_split": 4,
+      "min_samples_leaf": 2,
+      "max_depth": 6
+    },
+    "LightGBM": {
+      "subsample": 1.0,
+      "num_leaves": 15,
+      "n_estimators": 200,
+      "learning_rate": 0.03,
+      "colsample_bytree": 1.0
+    },
+    "XGBoost": {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.8
+    }
+  },
+  "metrics_test": {
+    "roc_auc": 0.8478105866852671,
+    "pr_auc": 0.6635077072665637,
+    "f1_score": 0.5787106446776612,
+    "precision": 0.658703071672355,
+    "recall": 0.516042780748663,
+    "accuracy": 0.8005677785663591,
+    "brier_score": 0.13487695157527924
+  },
+  "all_models_eval": {
+    "Baseline (Dummy)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.2654364797728886,
+      "f1_score": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "accuracy": 0.7345635202271115,
+      "brier_score": 0.2654364797728886
+    },
+    "Logistic Regression": {
+      "roc_auc": 0.8426154124363843,
+      "pr_auc": 0.6360904290374312,
+      "f1_score": 0.5842026825633383,
+      "precision": 0.6599326599326599,
+      "recall": 0.5240641711229946,
+      "accuracy": 0.8019872249822569,
+      "brier_score": 0.13748372116143365
+    },
+    "Random Forest": {
+      "roc_auc": 0.8440931049626702,
+      "pr_auc": 0.6563649264133735,
+      "f1_score": 0.5590062111801242,
+      "precision": 0.6666666666666666,
+      "recall": 0.48128342245989303,
+      "accuracy": 0.7984386089425124,
+      "brier_score": 0.13667486870267512
+    },
+    "LightGBM": {
+      "roc_auc": 0.8442209822005219,
+      "pr_auc": 0.6585221550917324,
+      "f1_score": 0.578386605783866,
+      "precision": 0.6713780918727915,
+      "recall": 0.5080213903743316,
+      "accuracy": 0.8034066713981547,
+      "brier_score": 0.13592406604947885
+    },
+    "XGBoost": {
+      "roc_auc": 0.8478105866852671,
+      "pr_auc": 0.6635077072665637,
+      "f1_score": 0.5787106446776612,
+      "precision": 0.658703071672355,
+      "recall": 0.516042780748663,
+      "accuracy": 0.8005677785663591,
+      "brier_score": 0.13487695157527924
+    },
+    "Ensemble (RF+LGB+XGB)": {
+      "roc_auc": 0.8468495698674727,
+      "pr_auc": 0.6638562713698494,
+      "f1_score": 0.5779122541603631,
+      "precision": 0.6655052264808362,
+      "recall": 0.5106951871657754,
+      "accuracy": 0.8019872249822569,
+      "brier_score": 0.13509074544072125
+    },
+    "XGBoost + SMOTE": {
+      "roc_auc": 0.8422950734971195,
+      "pr_auc": 0.6453953870384304,
+      "f1_score": 0.6263345195729537,
+      "precision": 0.5628997867803838,
+      "recall": 0.7058823529411765,
+      "accuracy": 0.7764371894960965,
+      "brier_score": 0.14726626873016357
+    }
+  },
+  "cv_results": {
+    "Baseline (Dummy)": {
+      "cv_roc_auc_mean": 0.5,
+      "cv_roc_auc_std": 0.0,
+      "cv_pr_auc_mean": 0.2653532460941748
+    },
+    "Logistic Regression": {
+      "cv_roc_auc_mean": 0.8461585633090584,
+      "cv_roc_auc_std": 0.011507376272194985,
+      "cv_pr_auc_mean": 0.6641905589535158
+    },
+    "Random Forest": {
+      "cv_roc_auc_mean": 0.8474284241296332,
+      "cv_roc_auc_std": 0.009149128694386412,
+      "cv_pr_auc_mean": 0.6626228913366009
+    },
+    "LightGBM": {
+      "cv_roc_auc_mean": 0.8458779907462486,
+      "cv_roc_auc_std": 0.011067199603294112,
+      "cv_pr_auc_mean": 0.6575870687738075
+    },
+    "XGBoost": {
+      "cv_roc_auc_mean": 0.8492163128937016,
+      "cv_roc_auc_std": 0.011798835241738324,
+      "cv_pr_auc_mean": 0.6683012467662799
+    },
+    "XGBoost + SMOTE": {
+      "cv_roc_auc_mean": 0.8469536110521589,
+      "cv_roc_auc_std": 0.011308311892430064,
+      "cv_pr_auc_mean": 0.6598536555570881
+    },
+    "Ensemble (RF+LGB+XGB)": {
+      "cv_roc_auc_mean": 0.8489921185899657,
+      "cv_roc_auc_std": 0.010631701764349358,
+      "cv_pr_auc_mean": 0.6658828108445695
+    }
+  },
+  "categorical_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "tenure_group"
+  ],
+  "numerical_columns": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "tenure_years",
+    "num_services",
+    "charge_per_service",
+    "total_to_monthly_ratio",
+    "is_month_to_month",
+    "has_tech_support",
+    "has_online_security",
+    "has_fiber_optic",
+    "high_monthly_charges",
+    "paperless_and_echeck"
+  ],
+  "feature_names": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "tenure_group",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "tenure_years",
+    "num_services",
+    "charge_per_service",
+    "total_to_monthly_ratio",
+    "is_month_to_month",
+    "has_tech_support",
+    "has_online_security",
+    "has_fiber_optic",
+    "high_monthly_charges",
+    "paperless_and_echeck"
+  ],
+  "top_features": [
+    {
+      "feature": "MonthlyCharges",
+      "importance": 514
+    },
+    {
+      "feature": "TotalCharges",
+      "importance": 450
+    },
+    {
+      "feature": "total_to_monthly_ratio",
+      "importance": 398
+    },
+    {
+      "feature": "charge_per_service",
+      "importance": 250
+    },
+    {
+      "feature": "tenure",
+      "importance": 210
+    },
+    {
+      "feature": "is_month_to_month",
+      "importance": 76
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "importance": 74
+    },
+    {
+      "feature": "MultipleLines_No",
+      "importance": 72
+    },
+    {
+      "feature": "PaperlessBilling_No",
+      "importance": 65
+    },
+    {
+      "feature": "paperless_and_echeck",
+      "importance": 52
+    },
+    {
+      "feature": "OnlineBackup_No",
+      "importance": 52
+    },
+    {
+      "feature": "TechSupport_No",
+      "importance": 50
+    },
+    {
+      "feature": "Contract_Two year",
+      "importance": 47
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "importance": 47
+    },
+    {
+      "feature": "Contract_One year",
+      "importance": 45
+    }
+  ],
+  "allowed_values": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "SeniorCitizen": [
+      0,
+      1
+    ],
+    "Partner": [
+      "No",
+      "Yes"
+    ],
+    "Dependents": [
+      "No",
+      "Yes"
+    ],
+    "PhoneService": [
+      "No",
+      "Yes"
+    ],
+    "MultipleLines": [
+      "No",
+      "No phone service",
+      "Yes"
+    ],
+    "InternetService": [
+      "DSL",
+      "Fiber optic",
+      "No"
+    ],
+    "OnlineSecurity": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "OnlineBackup": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "DeviceProtection": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "TechSupport": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "StreamingTV": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "StreamingMovies": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Contract": [
+      "Month-to-month",
+      "One year",
+      "Two year"
+    ],
+    "PaperlessBilling": [
+      "No",
+      "Yes"
+    ],
+    "PaymentMethod": [
+      "Bank transfer (automatic)",
+      "Credit card (automatic)",
+      "Electronic check",
+      "Mailed check"
+    ],
+    "tenure_group": [
+      "0-12m",
+      "13-24m",
+      "25-48m",
+      "49-60m",
+      "60m+"
+    ]
+  }
+}

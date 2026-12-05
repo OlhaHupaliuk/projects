@@ -1,0 +1,15 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\User\AppData\Local\Python\pythoncore-3.14-64\python.exe
+rootdir: C:\Users\User\lnu\проекти
+plugins: anyio-4.16.0
+collecting ... collected 7 items
+
+telco-customer-churn/tests/test_api.py::test_health_endpoint PASSED      [ 14%]
+telco-customer-churn/tests/test_api.py::test_metadata_endpoint PASSED    [ 28%]
+telco-customer-churn/tests/test_api.py::test_stats_summary_endpoint PASSED [ 42%]
+telco-customer-churn/tests/test_api.py::test_predict_churn_single PASSED [ 57%]
+telco-customer-churn/tests/test_api.py::test_predict_churn_high_risk_recommendations PASSED [ 71%]
+telco-customer-churn/tests/test_api.py::test_predict_batch PASSED        [ 85%]
+telco-customer-churn/tests/test_api.py::test_monitoring_recent PASSED    [100%]
+
+============================== 7 passed in 1.94s ==============================

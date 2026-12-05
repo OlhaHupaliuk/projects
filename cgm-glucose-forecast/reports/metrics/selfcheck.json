@@ -1,0 +1,57 @@
+[
+  {
+    "check": "API відповідає через nginx (GET /api/health)",
+    "ok": true,
+    "detail": "Ансамбль LightGBM + XGBoost"
+  },
+  {
+    "check": "Ансамбль регресії та класифікатори ризику завантажено",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Redis підключено",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "MongoDB підключено",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Аналіз 3-хвилинного запису сенсора Yuwell Anytime працює",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Точковий симулятор прогнозу та попередження гіпоглікемії працює",
+    "ok": true,
+    "detail": "ризик гіпо: 0.9584"
+  },
+  {
+    "check": "Перший запит обчислено моделлю (не з кешу)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Повторний запит береться з кешу Redis",
+    "ok": true,
+    "detail": "208.43 мс проти 0.49 мс"
+  },
+  {
+    "check": "Запити записано в журнал MongoDB (GET /api/monitoring/recent)",
+    "ok": true,
+    "detail": "усього записів: 7"
+  },
+  {
+    "check": "Порожній запит дає код 400 і пояснення помилки",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Інтерфейс Streamlit відкривається через nginx",
+    "ok": true,
+    "detail": ""
+  }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "check": "API відповідає через nginx (GET /api/health)",
+  "ok": true,
+  "detail": "{\"model\":\"Ансамбль XGBoost + LightGBM\",\"model_loaded\":true,\"mongo\":true,\"redis\":true,\"status\":\"ok\",\"uptime_s\":17.6,\"version\":\"1.0.0\"}"
+ },
+ {
+  "check": "Модель завантажено",
+  "ok": true,
+  "detail": "Ансамбль XGBoost + LightGBM"
+ },
+ {
+  "check": "Redis підключено",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "MongoDB підключено",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Довідники районів і типів доступні (GET /api/metadata)",
+  "ok": true,
+  "detail": "районів: 127"
+ },
+ {
+  "check": "Оцінка ціни працює (POST /api/predict/price)",
+  "ok": true,
+  "detail": "145 євро, діапазон {'max': 246, 'min': 89}"
+ },
+ {
+  "check": "Діапазон містить оцінку",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Перший запит не з кешу",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Повторний запит береться з кешу Redis",
+  "ok": true,
+  "detail": "104.54 мс проти 2.17 мс"
+ },
+ {
+  "check": "Завищена ціна розпізнається",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Запити записано в журнал MongoDB",
+  "ok": true,
+  "detail": "усього записів: 13"
+ },
+ {
+  "check": "Неправильні дані дають код 400 і зрозуміле пояснення",
+  "ok": true,
+  "detail": "{\"error\":\"Поле neighbourhood містить невідомий район, список є в /metadata\"}"
+ },
+ {
+  "check": "Невідомий маршрут дає код 404",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Інтерфейс Streamlit відкривається через nginx",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "Сервер Streamlit працює",
+  "ok": true,
+  "detail": ""
+ }
+]

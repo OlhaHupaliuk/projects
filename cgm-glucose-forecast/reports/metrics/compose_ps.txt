@@ -1,0 +1,6 @@
+﻿SERVICE        IMAGE                               STATUS                        PORTS
+flask-api      cgm-glucose-forecast-flask-api      Up 53 seconds (healthy)       0.0.0.0:5003->5000/tcp, [::]:5003->5000/tcp
+mongo          mongo:7.0                           Up About a minute (healthy)   27017/tcp
+nginx          nginx:1.27-alpine                   Up Less than a second         0.0.0.0:8082->80/tcp, [::]:8082->80/tcp
+redis          redis:7.2-alpine                    Up About a minute (healthy)   6379/tcp
+streamlit-ui   cgm-glucose-forecast-streamlit-ui   Up 47 seconds                 0.0.0.0:8504->8501/tcp, [::]:8504->8501/tcp

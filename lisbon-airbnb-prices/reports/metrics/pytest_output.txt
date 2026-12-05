@@ -1,0 +1,36 @@
+﻿docker :  Container lisbon-airbnb-prices-flask-api-run-5c2f9903fb92 Creating 
+At line:1 char:736
++ ... -- pytest"; docker compose run --rm --no-deps flask-api sh -c "cd /ap ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container lisb...3fb92 Creating :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container lisbon-airbnb-prices-flask-api-run-5c2f9903fb92 Created 
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.3.4, pluggy-1.7.0 -- /usr/local/bin/python
+rootdir: /app
+collecting ... collected 21 items
+
+tests/test_api.py::test_health PASSED                                    [  4%]
+tests/test_api.py::test_metadata_lists_choices PASSED                    [  9%]
+tests/test_api.py::test_prediction_is_plausible_and_range_contains_it PASSED [ 14%]
+tests/test_api.py::test_prediction_works_without_optional_fields PASSED  [ 19%]
+tests/test_api.py::test_bigger_home_costs_more PASSED                    [ 23%]
+tests/test_api.py::test_private_room_is_cheaper_than_entire_home PASSED  [ 28%]
+tests/test_api.py::test_asking_price_verdict PASSED                      [ 33%]
+tests/test_api.py::test_bad_input_returns_400[change0] PASSED            [ 38%]
+tests/test_api.py::test_bad_input_returns_400[change1] PASSED            [ 42%]
+tests/test_api.py::test_bad_input_returns_400[change2] PASSED            [ 47%]
+tests/test_api.py::test_bad_input_returns_400[change3] PASSED            [ 52%]
+tests/test_api.py::test_bad_input_returns_400[change4] PASSED            [ 57%]
+tests/test_api.py::test_bad_input_returns_400[change5] PASSED            [ 61%]
+tests/test_api.py::test_bad_input_returns_400[change6] PASSED            [ 66%]
+tests/test_api.py::test_bad_input_returns_400[change7] PASSED            [ 71%]
+tests/test_api.py::test_missing_required_field_returns_400 PASSED        [ 76%]
+tests/test_api.py::test_non_json_returns_400 PASSED                      [ 80%]
+tests/test_api.py::test_unknown_route_returns_json PASSED                [ 85%]
+tests/test_api.py::test_features_do_not_contain_price_fields PASSED      [ 90%]
+tests/test_api.py::test_derived_features PASSED                          [ 95%]
+tests/test_api.py::test_distance_is_realistic PASSED                     [100%]
+
+============================== 21 passed in 3.05s ==============================

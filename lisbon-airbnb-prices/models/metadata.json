@@ -1,0 +1,823 @@
+{
+ "model_name": "Ансамбль XGBoost + LightGBM",
+ "trained_on_rows": 20904,
+ "currency": "EUR",
+ "snapshot": "2026-09-19",
+ "interval_log": {
+  "low": -0.48221867988231226,
+  "high": 0.5245271157367166,
+  "nominal_pct": 90,
+  "test_coverage_pct": 90.52155275065492
+ },
+ "test_metrics": {
+  "MAE": 43.77394332009594,
+  "RMSE": 80.09853361453632,
+  "MAPE": 24.508447469972968,
+  "MedAPE": 19.636326178424213,
+  "R2": 0.6067749116343106,
+  "R2_log": 0.7207176690326853,
+  "within_10": 27.24458204334365,
+  "within_20": 50.98833055489402
+ },
+ "ensemble_weights": {
+  "xgboost": 0.4999331900681015,
+  "lightgbm": 0.5000668099318984
+ },
+ "neighbourhoods": {
+  "A dos Cunhados e Maceira": {
+   "latitude": 39.147366864247495,
+   "longitude": -9.363096844381811,
+   "municipality": "Torres Vedras",
+   "n": 142
+  },
+  "Abrigada e Cabanas de Torres": {
+   "latitude": 39.13777212998315,
+   "longitude": -9.01779,
+   "municipality": "Alenquer",
+   "n": 12
+  },
+  "Agualva e Mira-Sintra": {
+   "latitude": 38.7726112,
+   "longitude": -9.29762415,
+   "municipality": "Sintra",
+   "n": 36
+  },
+  "Ajuda": {
+   "latitude": 38.70475141088439,
+   "longitude": -9.199035,
+   "municipality": "Lisboa",
+   "n": 202
+  },
+  "Alcabideche": {
+   "latitude": 38.7313076,
+   "longitude": -9.42157,
+   "municipality": "Cascais",
+   "n": 139
+  },
+  "Alcântara": {
+   "latitude": 38.70435,
+   "longitude": -9.18136,
+   "municipality": "Lisboa",
+   "n": 236
+  },
+  "Aldeia Galega da Merceana e Aldeia Gavinha": {
+   "latitude": 39.08332,
+   "longitude": -9.112998204622048,
+   "municipality": "Alenquer",
+   "n": 6
+  },
+  "Alenquer (Santo Estêvão e Triana)": {
+   "latitude": 39.05456,
+   "longitude": -9.005375,
+   "municipality": "Alenquer",
+   "n": 36
+  },
+  "Alfragide": {
+   "latitude": 38.7372,
+   "longitude": -9.222555,
+   "municipality": "Amadora",
+   "n": 6
+  },
+  "Alguber": {
+   "latitude": 39.27328872680664,
+   "longitude": -9.019858360290527,
+   "municipality": "Cadaval",
+   "n": 1
+  },
+  "Algueirão-Mem Martins": {
+   "latitude": 38.79822385636077,
+   "longitude": -9.33903,
+   "municipality": "Sintra",
+   "n": 43
+  },
+  "Algés, Linda-a-Velha e Cruz Quebrada-Dafundo": {
+   "latitude": 38.701935000000006,
+   "longitude": -9.234739999999999,
+   "municipality": "Oeiras",
+   "n": 122
+  },
+  "Alhandra, São João dos Montes e Calhandriz": {
+   "latitude": 38.935665,
+   "longitude": -9.0639,
+   "municipality": "Vila Franca de Xira",
+   "n": 6
+  },
+  "Almargem do Bispo, Pêro Pinheiro e Montelavar": {
+   "latitude": 38.825995000000006,
+   "longitude": -9.27425,
+   "municipality": "Sintra",
+   "n": 30
+  },
+  "Alvalade": {
+   "latitude": 38.75129501090051,
+   "longitude": -9.14172,
+   "municipality": "Lisboa",
+   "n": 177
+  },
+  "Alverca do Ribatejo e Sobralinho": {
+   "latitude": 38.90311,
+   "longitude": -9.04585,
+   "municipality": "Vila Franca de Xira",
+   "n": 9
+  },
+  "Areeiro": {
+   "latitude": 38.7397303,
+   "longitude": -9.13488,
+   "municipality": "Lisboa",
+   "n": 270
+  },
+  "Arranhó": {
+   "latitude": 38.97661807237845,
+   "longitude": -9.118829999999999,
+   "municipality": "Arruda dos Vinhos",
+   "n": 4
+  },
+  "Arroios": {
+   "latitude": 38.72539,
+   "longitude": -9.13575,
+   "municipality": "Lisboa",
+   "n": 1735
+  },
+  "Arruda dos Vinhos": {
+   "latitude": 38.98355,
+   "longitude": -9.07744,
+   "municipality": "Arruda dos Vinhos",
+   "n": 3
+  },
+  "Aveiras de Cima": {
+   "latitude": 39.1376,
+   "longitude": -8.87715,
+   "municipality": "Azambuja",
+   "n": 1
+  },
+  "Avenidas Novas": {
+   "latitude": 38.73566445,
+   "longitude": -9.149276832209015,
+   "municipality": "Lisboa",
+   "n": 546
+  },
+  "Azambuja": {
+   "latitude": 39.0742586,
+   "longitude": -8.8676589,
+   "municipality": "Azambuja",
+   "n": 7
+  },
+  "Azueira e Sobral da Abelheira": {
+   "latitude": 38.999956810457725,
+   "longitude": -9.296135,
+   "municipality": "Mafra",
+   "n": 18
+  },
+  "Barcarena": {
+   "latitude": 38.732060000000004,
+   "longitude": -9.27629,
+   "municipality": "Oeiras",
+   "n": 18
+  },
+  "Beato": {
+   "latitude": 38.734325,
+   "longitude": -9.116315,
+   "municipality": "Lisboa",
+   "n": 114
+  },
+  "Belém": {
+   "latitude": 38.69780135,
+   "longitude": -9.204265,
+   "municipality": "Lisboa",
+   "n": 238
+  },
+  "Benfica": {
+   "latitude": 38.75032,
+   "longitude": -9.20087395,
+   "municipality": "Lisboa",
+   "n": 54
+  },
+  "Bucelas": {
+   "latitude": 38.911639071726334,
+   "longitude": -9.119632803526844,
+   "municipality": "Loures",
+   "n": 8
+  },
+  "Cacém e São Marcos": {
+   "latitude": 38.765355,
+   "longitude": -9.3021,
+   "municipality": "Sintra",
+   "n": 14
+  },
+  "Cadaval e Pêro Moniz": {
+   "latitude": 39.2375778130365,
+   "longitude": -9.12013969956472,
+   "municipality": "Cadaval",
+   "n": 7
+  },
+  "Camarate, Unhos e Apelação": {
+   "latitude": 38.80258015,
+   "longitude": -9.135185,
+   "municipality": "Loures",
+   "n": 16
+  },
+  "Campelos e Outeiro da Cabeça": {
+   "latitude": 39.1917513,
+   "longitude": -9.18048,
+   "municipality": "Torres Vedras",
+   "n": 4
+  },
+  "Campo de Ourique": {
+   "latitude": 38.718807,
+   "longitude": -9.1640613116394,
+   "municipality": "Lisboa",
+   "n": 340
+  },
+  "Campolide": {
+   "latitude": 38.728779,
+   "longitude": -9.16457,
+   "municipality": "Lisboa",
+   "n": 273
+  },
+  "Carcavelos e Parede": {
+   "latitude": 38.689085000000006,
+   "longitude": -9.344930399999999,
+   "municipality": "Cascais",
+   "n": 364
+  },
+  "Cardosas": {
+   "latitude": 38.97573,
+   "longitude": -9.03807,
+   "municipality": "Arruda dos Vinhos",
+   "n": 1
+  },
+  "Carnaxide e Queijas": {
+   "latitude": 38.7227679,
+   "longitude": -9.25444,
+   "municipality": "Oeiras",
+   "n": 19
+  },
+  "Carnide": {
+   "latitude": 38.75968,
+   "longitude": -9.188735861901852,
+   "municipality": "Lisboa",
+   "n": 25
+  },
+  "Carregado e Cadafais": {
+   "latitude": 39.02187081818842,
+   "longitude": -8.981858590178303,
+   "municipality": "Alenquer",
+   "n": 14
+  },
+  "Carvoeira": {
+   "latitude": 38.93744,
+   "longitude": -9.41172,
+   "municipality": "Mafra",
+   "n": 87
+  },
+  "Carvoeira e Carmes": {
+   "latitude": 39.08078198972012,
+   "longitude": -9.169261667706317,
+   "municipality": "Torres Vedras",
+   "n": 4
+  },
+  "Casal de Cambra": {
+   "latitude": 38.79825,
+   "longitude": -9.22401,
+   "municipality": "Sintra",
+   "n": 9
+  },
+  "Cascais e Estoril": {
+   "latitude": 38.7030189,
+   "longitude": -9.42157,
+   "municipality": "Cascais",
+   "n": 1389
+  },
+  "Colares": {
+   "latitude": 38.81251,
+   "longitude": -9.462205,
+   "municipality": "Sintra",
+   "n": 408
+  },
+  "Dois Portos e Runa": {
+   "latitude": 39.066066861065465,
+   "longitude": -9.2024418,
+   "municipality": "Torres Vedras",
+   "n": 18
+  },
+  "Encarnação": {
+   "latitude": 39.0242869,
+   "longitude": -9.4054512,
+   "municipality": "Mafra",
+   "n": 49
+  },
+  "Encosta do Sol": {
+   "latitude": 38.76337,
+   "longitude": -9.20655,
+   "municipality": "Amadora",
+   "n": 23
+  },
+  "Enxara do Bispo, Gradil e Vila Franca do Rosário": {
+   "latitude": 38.98319951399105,
+   "longitude": -9.266185,
+   "municipality": "Mafra",
+   "n": 22
+  },
+  "Ericeira": {
+   "latitude": 38.96593,
+   "longitude": -9.415322257698149,
+   "municipality": "Mafra",
+   "n": 644
+  },
+  "Estrela": {
+   "latitude": 38.708275,
+   "longitude": -9.15964005,
+   "municipality": "Lisboa",
+   "n": 798
+  },
+  "Falagueira-Venda Nova": {
+   "latitude": 38.75712,
+   "longitude": -9.223218164975137,
+   "municipality": "Amadora",
+   "n": 18
+  },
+  "Fanhões": {
+   "latitude": 38.88096,
+   "longitude": -9.160955000000001,
+   "municipality": "Loures",
+   "n": 2
+  },
+  "Freiria": {
+   "latitude": 39.02269340777266,
+   "longitude": -9.320682954631032,
+   "municipality": "Torres Vedras",
+   "n": 7
+  },
+  "Igreja Nova e Cheleiros": {
+   "latitude": 38.89496483195522,
+   "longitude": -9.315785,
+   "municipality": "Mafra",
+   "n": 12
+  },
+  "Lamas e Cercal": {
+   "latitude": 39.222825,
+   "longitude": -9.06068,
+   "municipality": "Cadaval",
+   "n": 22
+  },
+  "Loures": {
+   "latitude": 38.83535,
+   "longitude": -9.167289923541254,
+   "municipality": "Loures",
+   "n": 28
+  },
+  "Lourinhã e Atalaia": {
+   "latitude": 39.2586717,
+   "longitude": -9.32975,
+   "municipality": "Lourinhã",
+   "n": 325
+  },
+  "Lousa": {
+   "latitude": 38.8907904,
+   "longitude": -9.2081071,
+   "municipality": "Loures",
+   "n": 3
+  },
+  "Lumiar": {
+   "latitude": 38.76787909999999,
+   "longitude": -9.16242,
+   "municipality": "Lisboa",
+   "n": 97
+  },
+  "Mafra": {
+   "latitude": 38.954085,
+   "longitude": -9.3615,
+   "municipality": "Mafra",
+   "n": 50
+  },
+  "Malveira e São Miguel de Alcaina": {
+   "latitude": 38.92717728368177,
+   "longitude": -9.261807970910073,
+   "municipality": "Mafra",
+   "n": 4
+  },
+  "Manique do Intendente, V.N.de S.Pedro e Maçussa": {
+   "latitude": 39.19516,
+   "longitude": -8.8674,
+   "municipality": "Azambuja",
+   "n": 3
+  },
+  "Marvila": {
+   "latitude": 38.748545,
+   "longitude": -9.10836035,
+   "municipality": "Lisboa",
+   "n": 72
+  },
+  "Massamá e Monte Abraão": {
+   "latitude": 38.757456399999995,
+   "longitude": -9.267494059023832,
+   "municipality": "Sintra",
+   "n": 40
+  },
+  "Maxial e Monte Redondo": {
+   "latitude": 39.13595547514717,
+   "longitude": -9.19048929358597,
+   "municipality": "Torres Vedras",
+   "n": 4
+  },
+  "Meca": {
+   "latitude": 39.07509,
+   "longitude": -9.04129,
+   "municipality": "Alenquer",
+   "n": 1
+  },
+  "Milharado": {
+   "latitude": 38.93032,
+   "longitude": -9.20169,
+   "municipality": "Mafra",
+   "n": 5
+  },
+  "Mina de Água": {
+   "latitude": 38.76122,
+   "longitude": -9.2347574,
+   "municipality": "Amadora",
+   "n": 57
+  },
+  "Miragaia e Marteleira": {
+   "latitude": 39.22503211739692,
+   "longitude": -9.2787369,
+   "municipality": "Lourinhã",
+   "n": 8
+  },
+  "Misericórdia": {
+   "latitude": 38.71076,
+   "longitude": -9.14682,
+   "municipality": "Lisboa",
+   "n": 2354
+  },
+  "Moita dos Ferreiros": {
+   "latitude": 39.24807,
+   "longitude": -9.226,
+   "municipality": "Lourinhã",
+   "n": 5
+  },
+  "Moscavide e Portela": {
+   "latitude": 38.777885,
+   "longitude": -9.10258,
+   "municipality": "Loures",
+   "n": 93
+  },
+  "Odivelas": {
+   "latitude": 38.79286,
+   "longitude": -9.18092,
+   "municipality": "Odivelas",
+   "n": 69
+  },
+  "Oeiras e S.Julião da Barra, Paço de Arcos e Caxias": {
+   "latitude": 38.69296425,
+   "longitude": -9.3055091,
+   "municipality": "Oeiras",
+   "n": 230
+  },
+  "Olhalvo": {
+   "latitude": 39.112015,
+   "longitude": -9.052975,
+   "municipality": "Alenquer",
+   "n": 2
+  },
+  "Olivais": {
+   "latitude": 38.767495,
+   "longitude": -9.118268149195938,
+   "municipality": "Lisboa",
+   "n": 166
+  },
+  "Ota": {
+   "latitude": 39.11039761700451,
+   "longitude": -8.988432101905346,
+   "municipality": "Alenquer",
+   "n": 1
+  },
+  "Painho e Figueiros": {
+   "latitude": 39.29904998419542,
+   "longitude": -9.047195569217173,
+   "municipality": "Cadaval",
+   "n": 2
+  },
+  "Parque das Nações": {
+   "latitude": 38.769165,
+   "longitude": -9.097465833333334,
+   "municipality": "Lisboa",
+   "n": 258
+  },
+  "Penha de França": {
+   "latitude": 38.72936,
+   "longitude": -9.1295031,
+   "municipality": "Lisboa",
+   "n": 504
+  },
+  "Peral": {
+   "latitude": 39.26003139114084,
+   "longitude": -9.056416729889365,
+   "municipality": "Cadaval",
+   "n": 6
+  },
+  "Ponte do Rol": {
+   "latitude": 39.08998,
+   "longitude": -9.316443064695596,
+   "municipality": "Torres Vedras",
+   "n": 8
+  },
+  "Pontinha e Famões": {
+   "latitude": 38.76567,
+   "longitude": -9.20138,
+   "municipality": "Odivelas",
+   "n": 28
+  },
+  "Porto Salvo": {
+   "latitude": 38.7164236,
+   "longitude": -9.3095,
+   "municipality": "Oeiras",
+   "n": 11
+  },
+  "Póvoa de Santa Iria e Forte da Casa": {
+   "latitude": 38.86603,
+   "longitude": -9.063652,
+   "municipality": "Vila Franca de Xira",
+   "n": 11
+  },
+  "Póvoa de Santo Adrião e Olival de Basto": {
+   "latitude": 38.79104,
+   "longitude": -9.16601,
+   "municipality": "Odivelas",
+   "n": 33
+  },
+  "Queluz e Belas": {
+   "latitude": 38.76015,
+   "longitude": -9.258614987475443,
+   "municipality": "Sintra",
+   "n": 42
+  },
+  "Ramada e Caneças": {
+   "latitude": 38.8112349,
+   "longitude": -9.19898537323117,
+   "municipality": "Odivelas",
+   "n": 24
+  },
+  "Ramalhal": {
+   "latitude": 39.13801519421543,
+   "longitude": -9.23334,
+   "municipality": "Torres Vedras",
+   "n": 9
+  },
+  "Reguengo Grande": {
+   "latitude": 39.291831862894725,
+   "longitude": -9.21621,
+   "municipality": "Lourinhã",
+   "n": 23
+  },
+  "Ribafria e Pereiro de Palhacana": {
+   "latitude": 39.04448,
+   "longitude": -9.10968,
+   "municipality": "Alenquer",
+   "n": 11
+  },
+  "Ribamar": {
+   "latitude": 39.21272257656611,
+   "longitude": -9.341321983919709,
+   "municipality": "Lourinhã",
+   "n": 44
+  },
+  "Rio de Mouro": {
+   "latitude": 38.78299,
+   "longitude": -9.3214932,
+   "municipality": "Sintra",
+   "n": 49
+  },
+  "S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim": {
+   "latitude": 38.79906,
+   "longitude": -9.385856527508553,
+   "municipality": "Sintra",
+   "n": 595
+  },
+  "S.Pedro e Santiago, S.Maria e S.Miguel, e Matacães": {
+   "latitude": 39.09362,
+   "longitude": -9.26103,
+   "municipality": "Torres Vedras",
+   "n": 39
+  },
+  "Sacavém e Prior Velho": {
+   "latitude": 38.793209762570164,
+   "longitude": -9.106569100000002,
+   "municipality": "Loures",
+   "n": 54
+  },
+  "Santa Bárbara": {
+   "latitude": 39.20941691572713,
+   "longitude": -9.306799999999999,
+   "municipality": "Lourinhã",
+   "n": 32
+  },
+  "Santa Clara": {
+   "latitude": 38.78165,
+   "longitude": -9.157425,
+   "municipality": "Lisboa",
+   "n": 30
+  },
+  "Santa Iria de Azoia, São João da Talha e Bobadela": {
+   "latitude": 38.82932593959136,
+   "longitude": -9.10014522157567,
+   "municipality": "Loures",
+   "n": 34
+  },
+  "Santa Maria Maior": {
+   "latitude": 38.71226,
+   "longitude": -9.1349,
+   "municipality": "Lisboa",
+   "n": 3319
+  },
+  "Santiago dos Velhos": {
+   "latitude": 38.987735748291016,
+   "longitude": -9.10795783996582,
+   "municipality": "Arruda dos Vinhos",
+   "n": 3
+  },
+  "Santo Antão e São Julião do Tojal": {
+   "latitude": 38.85185,
+   "longitude": -9.166360000000001,
+   "municipality": "Loures",
+   "n": 8
+  },
+  "Santo António": {
+   "latitude": 38.72083,
+   "longitude": -9.14587,
+   "municipality": "Lisboa",
+   "n": 1219
+  },
+  "Santo António dos Cavaleiros e Frielas": {
+   "latitude": 38.8129385,
+   "longitude": -9.165479999999999,
+   "municipality": "Loures",
+   "n": 34
+  },
+  "Santo Isidoro": {
+   "latitude": 39.0021581,
+   "longitude": -9.413610284655764,
+   "municipality": "Mafra",
+   "n": 204
+  },
+  "Santo Quintino": {
+   "latitude": 39.0076265,
+   "longitude": -9.136455000000002,
+   "municipality": "Sobral de Monte Agraço",
+   "n": 14
+  },
+  "Sapataria": {
+   "latitude": 38.97058,
+   "longitude": -9.19639,
+   "municipality": "Sobral de Monte Agraço",
+   "n": 9
+  },
+  "Silveira": {
+   "latitude": 39.13164654900292,
+   "longitude": -9.380558350000001,
+   "municipality": "Torres Vedras",
+   "n": 122
+  },
+  "Sobral de Monte Agraço": {
+   "latitude": 39.015735,
+   "longitude": -9.168355,
+   "municipality": "Sobral de Monte Agraço",
+   "n": 2
+  },
+  "São Bartolomeu dos Galegos e Moledo": {
+   "latitude": 39.28287,
+   "longitude": -9.27531,
+   "municipality": "Lourinhã",
+   "n": 27
+  },
+  "São Domingos de Benfica": {
+   "latitude": 38.7471512,
+   "longitude": -9.17654,
+   "municipality": "Lisboa",
+   "n": 101
+  },
+  "São Domingos de Rana": {
+   "latitude": 38.70953994148139,
+   "longitude": -9.34465626832029,
+   "municipality": "Cascais",
+   "n": 75
+  },
+  "São João das Lampas e Terrugem": {
+   "latitude": 38.86535,
+   "longitude": -9.423285657230075,
+   "municipality": "Sintra",
+   "n": 162
+  },
+  "São Pedro da Cadeira": {
+   "latitude": 39.072460199999995,
+   "longitude": -9.406597239549258,
+   "municipality": "Torres Vedras",
+   "n": 42
+  },
+  "São Vicente": {
+   "latitude": 38.71766,
+   "longitude": -9.12791,
+   "municipality": "Lisboa",
+   "n": 1061
+  },
+  "Turcifal": {
+   "latitude": 39.0361547,
+   "longitude": -9.27026635,
+   "municipality": "Torres Vedras",
+   "n": 6
+  },
+  "Venda do Pinheiro e Santo Estêvão das Galés": {
+   "latitude": 38.91303,
+   "longitude": -9.257929,
+   "municipality": "Mafra",
+   "n": 3
+  },
+  "Venteira": {
+   "latitude": 38.7583,
+   "longitude": -9.23798,
+   "municipality": "Amadora",
+   "n": 77
+  },
+  "Ventosa": {
+   "latitude": 39.082441,
+   "longitude": -9.30205,
+   "municipality": "Alenquer",
+   "n": 9
+  },
+  "Vermelha": {
+   "latitude": 39.26920305996104,
+   "longitude": -9.107018511670752,
+   "municipality": "Cadaval",
+   "n": 14
+  },
+  "Vialonga": {
+   "latitude": 38.87646,
+   "longitude": -9.081669999999999,
+   "municipality": "Vila Franca de Xira",
+   "n": 2
+  },
+  "Vila Franca de Xira": {
+   "latitude": 38.95409,
+   "longitude": -8.98913,
+   "municipality": "Vila Franca de Xira",
+   "n": 39
+  },
+  "Vila Verde dos Francos": {
+   "latitude": 39.16016,
+   "longitude": -9.11294,
+   "municipality": "Alenquer",
+   "n": 15
+  },
+  "Vilar": {
+   "latitude": 39.18818,
+   "longitude": -9.105164049999999,
+   "municipality": "Cadaval",
+   "n": 8
+  },
+  "Vimeiro": {
+   "latitude": 39.18121,
+   "longitude": -9.315599716532908,
+   "municipality": "Lourinhã",
+   "n": 9
+  },
+  "Águas Livres": {
+   "latitude": 38.7478,
+   "longitude": -9.223485,
+   "municipality": "Amadora",
+   "n": 48
+  }
+ },
+ "room_types": [
+  "Ціле житло",
+  "Приватна кімната",
+  "Готельний номер",
+  "Спільна кімната"
+ ],
+ "property_types": [
+  "Entire rental unit",
+  "Private room in rental unit",
+  "Entire home",
+  "Entire condo",
+  "Private room in home",
+  "Private room in guesthouse",
+  "Room in hotel",
+  "Entire villa",
+  "Entire serviced apartment",
+  "Private room in bed and breakfast",
+  "Entire loft",
+  "Private room in villa",
+  "Entire townhouse",
+  "Room in boutique hotel",
+  "Private room in condo",
+  "Camper/RV",
+  "Boat",
+  "Entire cottage",
+  "Entire guesthouse",
+  "Private room in hostel",
+  "Tiny home",
+  "Private room in serviced apartment",
+  "Private room in casa particular",
+  "Private room in guest suite",
+  "Casa particular"
+ ]
+}

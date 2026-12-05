@@ -1,0 +1,103 @@
+{
+  "horizon_30m": {
+    "Інерційний бейзлайн (y_t)": {
+      "RMSE": 0.9397,
+      "MAE": 0.6421,
+      "MAPE_pct": 8.58,
+      "R2": 0.8925,
+      "Clarke_AB_pct": 99.61
+    },
+    "Ridge": {
+      "RMSE": 0.6564,
+      "MAE": 0.4657,
+      "MAPE_pct": 6.54,
+      "R2": 0.9476,
+      "Clarke_AB_pct": 99.8
+    },
+    "Random Forest": {
+      "RMSE": 0.6652,
+      "MAE": 0.4669,
+      "MAPE_pct": 6.53,
+      "R2": 0.9461,
+      "Clarke_AB_pct": 99.65
+    },
+    "LightGBM": {
+      "RMSE": 0.6477,
+      "MAE": 0.4572,
+      "MAPE_pct": 6.41,
+      "R2": 0.9489,
+      "Clarke_AB_pct": 99.66
+    },
+    "XGBoost": {
+      "RMSE": 0.648,
+      "MAE": 0.4562,
+      "MAPE_pct": 6.39,
+      "R2": 0.9489,
+      "Clarke_AB_pct": 99.64
+    },
+    "Ансамбль LightGBM + XGBoost": {
+      "RMSE": 0.646,
+      "MAE": 0.4552,
+      "MAPE_pct": 6.38,
+      "R2": 0.9492,
+      "Clarke_AB_pct": 99.66
+    }
+  },
+  "horizon_60m": {
+    "Інерційний бейзлайн (y_t)": {
+      "RMSE": 1.5979,
+      "MAE": 1.1007,
+      "MAPE_pct": 14.67,
+      "R2": 0.6887,
+      "Clarke_AB_pct": 98.58
+    },
+    "Ridge": {
+      "RMSE": 1.3146,
+      "MAE": 0.9364,
+      "MAPE_pct": 13.11,
+      "R2": 0.7893,
+      "Clarke_AB_pct": 98.38
+    },
+    "Random Forest": {
+      "RMSE": 1.2735,
+      "MAE": 0.9004,
+      "MAPE_pct": 12.61,
+      "R2": 0.8022,
+      "Clarke_AB_pct": 98.25
+    },
+    "LightGBM": {
+      "RMSE": 1.2573,
+      "MAE": 0.8887,
+      "MAPE_pct": 12.44,
+      "R2": 0.8072,
+      "Clarke_AB_pct": 98.38
+    },
+    "XGBoost": {
+      "RMSE": 1.2526,
+      "MAE": 0.885,
+      "MAPE_pct": 12.38,
+      "R2": 0.8087,
+      "Clarke_AB_pct": 98.39
+    },
+    "Ансамбль LightGBM + XGBoost": {
+      "RMSE": 1.2527,
+      "MAE": 0.8851,
+      "MAPE_pct": 12.39,
+      "R2": 0.8087,
+      "Clarke_AB_pct": 98.4
+    }
+  },
+  "hypoglycemia_60m": {
+    "ROC_AUC": 0.9707,
+    "PR_AUC": 0.7843,
+    "F1": 0.7195,
+    "Recall": 0.649,
+    "optimal_threshold": 0.85
+  },
+  "hyperglycemia_60m": {
+    "ROC_AUC": 0.9773,
+    "PR_AUC": 0.9503,
+    "F1": 0.8756,
+    "Recall": 0.8221
+  }
+}

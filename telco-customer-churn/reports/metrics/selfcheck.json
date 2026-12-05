@@ -1,0 +1,72 @@
+[
+  {
+    "check": "API відповідає через nginx (GET /api/health)",
+    "ok": true,
+    "detail": "XGBoost"
+  },
+  {
+    "check": "Модель відтоку завантажено",
+    "ok": true,
+    "detail": "XGBoost"
+  },
+  {
+    "check": "Redis підключено",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "MongoDB підключено",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Метадані та схема ознак доступні (GET /api/metadata)",
+    "ok": true,
+    "detail": "поріг: 0.34"
+  },
+  {
+    "check": "Індивідуальний скоринг працює (POST /api/predict/churn)",
+    "ok": true,
+    "detail": "ймовірність: 0.755"
+  },
+  {
+    "check": "Рекомендації утримання згенеровано для клієнта групи ризику",
+    "ok": true,
+    "detail": "рекомендацій: 4"
+  },
+  {
+    "check": "Перший запит обчислено моделлю (не з кешу)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Повторний запит береться з кешу Redis",
+    "ok": true,
+    "detail": "62.7 мс проти 0.46 мс"
+  },
+  {
+    "check": "Пакетний скоринг працює (POST /api/predict/batch)",
+    "ok": true,
+    "detail": "1409 записів"
+  },
+  {
+    "check": "Запити записано в журнал MongoDB (GET /api/monitoring/recent)",
+    "ok": true,
+    "detail": "усього записів: 7"
+  },
+  {
+    "check": "Неправильні дані дають код 400 і пояснення помилки",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Невідомий маршрут повертає код 404",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "Інтерфейс Streamlit відкривається через nginx",
+    "ok": true,
+    "detail": ""
+  }
+]

@@ -1,0 +1,6 @@
+﻿SERVICE        IMAGE                               STATUS                   PORTS
+flask-api      telco-customer-churn-flask-api      Up 6 minutes (healthy)   0.0.0.0:5001->5000/tcp, [::]:5001->5000/tcp
+mongo          mongo:7.0                           Up 6 minutes (healthy)   27017/tcp
+nginx          nginx:1.27-alpine                   Up Less than a second    0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
+redis          redis:7.2-alpine                    Up 6 minutes (healthy)   6379/tcp
+streamlit-ui   telco-customer-churn-streamlit-ui   Up 6 minutes             0.0.0.0:8502->8501/tcp, [::]:8502->8501/tcp
