@@ -173,10 +173,11 @@
   Проєкт 3 (GlucoSense): той самий базовий стек (flask 3.1.0, gunicorn 23.0.0, lightgbm >= 4.5.0, xgboost >= 2.1.0, scikit-learn >= 1.5.0, streamlit >= 1.41.0, plotly, redis, pymongo, pytest) + пакети xlrd та openpyxl для читання клінічних Excel-таблиць ShanghaiT1DM/T2DM. Обрано саме ці бібліотеки за швидкість C++-ядер бустингу, надійність Pipeline та простоту розгортання.
 
 Питання 23. GitHub-репозиторій
-  Проєкт 1 (CasaLisboa): Локально в lisbon-airbnb-prices/ реалізовано структуру api/, ml/, models/, data/raw/, data/processed/, scripts/, tests/, trainer/, ui/, reports/, docker-compose.yml, nginx.conf, README.md та .gitignore (ігнорує .env, data/raw/, .venv/).
-  Проєкт 2 (PulseGuard): Локально в telco-customer-churn/ має таку ж структуру api/, ml/, models/, data/, scripts/, tests/, ui/, reports/, docker-compose.yml, nginx.conf і детальний README.md.
-  Проєкт 3 (GlucoSense): Локально в cgm-glucose-forecast/ містить api/, ml/, models/, data/raw/ (125 Excel-файлів), data/processed/sample_patients/, scripts/, tests/, ui/, reports/, docker-compose.yml, nginx.conf та README.md.
-  Фактичний стан GitHub та план реалізації: Віддалений репозиторій на GitHub, Git LFS/DVC та GitHub Actions CI не налаштовувалися. Для публікації ми б створили репозиторій на GitHub за GitHub Flow (гілка main + feature-гілки, Conventional Commits), великі файли даних і *.joblib винесли б у .gitignore під керування DVC (або Git LFS), а в .github/workflows/ci.yml додали б автоперевірку ruff, pytest і docker compose build.
+  Посилання на спільний репозиторій усіх трьох проєктів: https://github.com/OlhaHupaliuk/projects (гілка main, кореневий README.md та .gitignore).
+  Проєкт 1 (CasaLisboa): У підкаталозі lisbon-airbnb-prices/ містить api/, ml/, models/, data/raw/, data/processed/, scripts/, tests/, trainer/, ui/, reports/, docker-compose.yml, nginx.conf, README.md та .gitignore (ігнорує .env, data/raw/, .venv/).
+  Проєкт 2 (PulseGuard): У підкаталозі telco-customer-churn/ має таку ж структуру api/, ml/, models/, data/, scripts/, tests/, ui/, reports/, docker-compose.yml, nginx.conf і детальний README.md.
+  Проєкт 3 (GlucoSense): У підкаталозі cgm-glucose-forecast/ містить api/, ml/, models/, data/raw/ (125 Excel-файлів), data/processed/sample_patients/, scripts/, tests/, ui/, reports/, docker-compose.yml, nginx.conf та README.md.
+  Фактичний стан DVC/CI та план розвитку: У поточному репозиторії дані й моделі (< 27 МБ) збережено безпосередньо в Git через їхній помірний розмір, а Git LFS/DVC та GitHub Actions CI наразі не підключалися. Для масштабування ми б винесли великі файли даних і *.joblib під керування DVC (або Git LFS), працювали за GitHub Flow (feature-гілки, Conventional Commits) і додали .github/workflows/ci.yml для автозапуску ruff, pytest та docker compose build.
 
 Питання 24. Тестування та відтворюваність
   Проєкт 1 (CasaLisboa): 21 автотест у tests/test_api.py (юніт-тести відсутності витоку LEAKAGE_FIELDS, формула відстані, поведінкові перевірки більшої квартири/приватної кімнати, 8 негативних кейсів HTTP 400) + 15 живих перевірок Docker-стека у selfcheck.py + браузерний прогін Playwright.
